@@ -1,4 +1,6 @@
 [
+  {"file": "cinéma.json", "label": "Cinéma (UE5)", "enabled": true},
+  {"file": "voc_cours_UE5.json", "label": "Vocabulaire Cours (UE5)", "enabled": true},
   {"file": "pi_sourd_UE4.json", "label": "Pi Sourd (UE4)", "enabled": true},
   {"file": "fleurs_UE4.json", "label": "Fleurs (UE4)", "enabled": true},
   {"file": "sentiments_UE4.json", "label": "Sentimens (UE4)", "enabled": true},
