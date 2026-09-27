@@ -1,0 +1,28 @@
+{
+  "words": [
+    {"word": "Bois (Temp: image)", "videos": ["temp_png_Bois.mp4"]},
+    {"word": "Brique (Temp: image)", "videos": ["temp_png_Brique.mp4"]},
+    {"word": "Aluminium (Temp: image)", "videos": ["temp_png_Aluminium.mp4"]},
+    {"word": "Béton (Temp: image)", "videos": ["temp_png_Béton.mp4"]},
+    {"word": "Building (Temp: image)", "videos": ["temp_png_Building.mp4"]},
+    {"word": "Château (Temp: image)", "videos": ["temp_png_Château.mp4"]},
+    {"word": "Chaume (Temp: image)", "videos": ["temp_png_Chaume.mp4"]},
+    {"word": "Colonne (Temp: image)", "videos": ["temp_png_Colonne.mp4"]},
+    {"word": "Cuivre (Temp: image)", "videos": ["temp_png_Cuivre.mp4"]},
+    {"word": "Église (Temp: image)", "videos": ["temp_png_Église.mp4"]},
+    {"word": "Fer forgé (Temp: image)", "videos": ["temp_png_Fer forgé.mp4"]},
+    {"word": "Maison Bel-Étage (Temp: image)", "videos": ["temp_png_Maison Bel-Étage.mp4"]},
+    {"word": "Marbre (Temp: image)", "videos": ["temp_png_Marbre.mp4"]},
+    {"word": "Mosaïque (Temp: image)", "videos": ["temp_png_Mosaïque.mp4"]},
+    {"word": "Phare (Temp: image)", "videos": ["temp_png_Phare.mp4"]},
+    {"word": "Pierre (Temp: image)", "videos": ["temp_png_Pierre.mp4"]},
+    {"word": "Pont (Temp: image)", "videos": ["temp_png_Pont.mp4"]},
+    {"word": "PVC (Temp: image)", "videos": ["temp_png_PVC.mp4"]},
+    {"word": "Serre (Temp: image)", "videos": ["temp_png_Serre.mp4"]},
+    {"word": "Statue (Temp: image)", "videos": ["temp_png_Statue.mp4"]},
+    {"word": "Terrasse (Temp: image)", "videos": ["temp_png_Terrasse.mp4"]},
+    {"word": "Tour (Temp: image)", "videos": ["temp_png_Tour.mp4"]},
+    {"word": "Tuile (Temp: image)", "videos": ["temp_png_Tuile.mp4"]},
+    {"word": "Verre (Temp: image)", "videos": ["temp_png_Verre.mp4"]}
+  ]
+}
