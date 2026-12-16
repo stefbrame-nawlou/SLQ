@@ -18,3 +18,13 @@
 .progress-status.not-practiced{background:#eef1ef;color:#62726b}
 .progress-empty{padding:22px 0}
 @media(max-width:560px){.progress-controls{align-items:stretch}.progress-controls .filter-label select{width:100%;min-width:0}.progress-item{padding:14px 12px}.progress-item-top{align-items:flex-start}.progress-item-bottom{align-items:flex-start;flex-direction:column;gap:7px}.progress-status{font-size:10px}}
+.topic-list{border-top:1px solid var(--line)}
+.topic-progress{padding:17px 4px;border-bottom:1px solid var(--line)}
+.topic-progress-heading,.topic-progress-footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.topic-progress-heading h3{margin:0;font:700 16px/1.35 Manrope,sans-serif;overflow-wrap:anywhere}
+.topic-progress-heading strong{font:800 16px Manrope,sans-serif;color:var(--green);flex:none}
+.topic-track{height:6px;margin:12px 0;background:#e5ebe5}
+.topic-track span{background:#8eae56;transition:width .25s ease}
+.topic-progress-footer{color:var(--muted);font-size:12px}
+.topic-progress-footer .text-button{white-space:nowrap}
+@media(max-width:560px){.topic-progress{padding:15px 0}.topic-progress-footer{align-items:flex-start;flex-wrap:wrap;gap:8px 14px}.topic-progress-footer .text-button{margin-left:auto}}
