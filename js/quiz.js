@@ -1,16 +1,6 @@
 import { videoCard, escapeHtml } from './catalog.js';
 
-function recordPractice(item, correct) {
-    let progress;
-    try { progress = JSON.parse(localStorage.getItem('slq_progress')) || {}; } catch { progress = {}; }
-    const key = item.word.normalize('NFC').toLocaleLowerCase('fr');
-    const entry = progress[key] || { word: item.word, correct: 0, wrong: 0 };
-    entry[correct ? 'correct' : 'wrong']++;
-    entry.lastAnswer = correct ? 'correct' : 'wrong';
-    entry.lastPracticed = new Date().toISOString();
-    progress[key] = entry;
-    localStorage.setItem('slq_progress', JSON.stringify(progress));
-}
+function recordPractice(item, correct) {   let progress;   try { progress = JSON.parse(localStorage.getItem('slq_progress')) || {}; } catch { progress = {}; }   const key = item.word.normalize('NFC').toLocaleLowerCase('fr');   for (const theme of item.themes || []) {     const bucket = progress[theme] && typeof progress[theme] === 'object' ? progress[theme] : {};     const entry = bucket[key] || { word: item.word, correct: 0, wrong: 0 };     entry[correct ? 'correct' : 'wrong']++;     entry.lastAnswer = correct ? 'correct' : 'wrong';     entry.lastPracticed = new Date().toISOString();     bucket[key] = entry;     progress[theme] = bucket;   }   localStorage.setItem('slq_progress', JSON.stringify(progress)); }
 
 const app = document.querySelector('#app');
 let state;
